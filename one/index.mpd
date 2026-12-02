@@ -13,8 +13,8 @@
 	<ServiceDescription id="0">
 	</ServiceDescription>
 	<Period id="0" start="PT0.0S">
-		<AdaptationSet id="0" contentType="video" startWithSAP="1" segmentAlignment="true" bitstreamSwitching="true" frameRate="3420000/113999" maxWidth="768" maxHeight="512" par="3:2" lang="eng">
-			<Representation id="0" mimeType="video/mp4" codecs="avc1.64001f" bandwidth="1141340" width="768" height="512" sar="1:1">
+		<AdaptationSet id="0" contentType="video" startWithSAP="1" segmentAlignment="true" bitstreamSwitching="true" frameRate="3420000/113999" maxWidth="1620" maxHeight="1080" par="3:2" lang="eng">
+			<Representation id="0" mimeType="video/mp4" codecs="avc1.640028" bandwidth="4550943" width="1620" height="1080" sar="1:1">
 				<SegmentTemplate timescale="90000" initialization="init-stream$RepresentationID$.m4s" media="chunk-stream$RepresentationID$-$Number%05d$.m4s" startNumber="1">
 					<SegmentTimeline>
 						<S t="0" d="450000" r="1" />
